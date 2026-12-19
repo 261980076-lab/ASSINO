@@ -1,0 +1,49 @@
+{
+    "id": "./",
+    "name": "UniMate AI Pro – Pakistan University Edition",
+    "short_name": "UniMate AI",
+    "description": "An academic workspace for Pakistani university students.",
+    "version": "3.0",
+    "lang": "en",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#080B16",
+    "theme_color": "#7C3AED",
+    "orientation": "any",
+    "categories": [
+        "education",
+        "productivity",
+        "utilities"
+    ],
+    "icons": [
+        {
+            "src": "./icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Assignment Studio",
+            "short_name": "Assignment",
+            "url": "./index.html#assignment"
+        },
+        {
+            "name": "Study Studio",
+            "short_name": "Study",
+            "url": "./index.html#study"
+        },
+        {
+            "name": "Kal Paper Hai",
+            "short_name": "Exam",
+            "url": "./index.html#exam"
+        },
+        {
+            "name": "My University LMS",
+            "short_name": "LMS",
+            "url": "./index.html#hub"
+        }
+    ]
+}

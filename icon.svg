@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512"
+     height="512"
+     viewBox="0 0 512 512">
+
+    <defs>
+        <linearGradient id="background"
+                        x1="0" y1="0"
+                        x2="1" y2="1">
+
+            <stop offset="0%" stop-color="#9D6BFF"/>
+            <stop offset="48%" stop-color="#7C3AED"/>
+            <stop offset="100%" stop-color="#2563EB"/>
+
+        </linearGradient>
+
+        <linearGradient id="shine"
+                        x1="0" y1="0"
+                        x2="1" y2="1">
+
+            <stop offset="0%" stop-color="#FFFFFF"/>
+            <stop offset="100%" stop-color="#BDEEFF"/>
+
+        </linearGradient>
+    </defs>
+
+    <rect width="512"
+          height="512"
+          rx="112"
+          fill="url(#background)"/>
+
+    <circle cx="405"
+            cy="92"
+            r="160"
+            fill="#FFFFFF"
+            opacity=".055"/>
+
+    <circle cx="80"
+            cy="460"
+            r="170"
+            fill="#06B6D4"
+            opacity=".12"/>
+
+    <!-- Graduation cap -->
+
+    <path d="M78 195
+             L256 107
+             L434 195
+             L256 283 Z"
+
+          fill="url(#shine)"/>
+
+    <path d="M149 247
+             L149 293
+             Q256 370 363 293
+             L363 247
+             L256 302 Z"
+
+          fill="#FFFFFF"/>
+
+    <!-- Tassel -->
+
+    <path d="M422 199
+             L422 286"
+
+          stroke="#FFFFFF"
+          stroke-width="14"
+          stroke-linecap="round"/>
+
+    <circle cx="422"
+            cy="296"
+            r="12"
+            fill="#FFFFFF"/>
+
+    <!-- Open book -->
+
+    <path d="M116 324
+             Q188 302 256 361
+             Q324 302 396 324
+             L396 382
+             Q323 356 256 409
+             Q189 356 116 382 Z"
+
+          fill="#FFFFFF"
+          opacity=".93"/>
+
+    <path d="M256 360 L256 404"
+          stroke="#7C3AED"
+          stroke-width="9"
+          stroke-linecap="round"/>
+
+    <!-- AI sparkle -->
+
+    <path d="M385 72
+             L395 102
+             L425 112
+             L395 122
+             L385 152
+             L375 122
+             L345 112
+             L375 102 Z"
+
+          fill="#67E8F9"/>
+
+    <circle cx="113"
+            cy="121"
+            r="10"
+            fill="#FFFFFF"
+            opacity=".85"/>
+
+</svg>

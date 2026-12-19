@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <meta name="theme-color" content="#7c3aed">
+
+    <meta name="description"
+          content="UniMate AI Pro — Your personal university study assistant.">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <title>UniMate AI Pro | Pakistan Edition</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon.svg">
+</head>
+
+<body>
+
+    <!-- Animated background -->
+
+    <div class="ambient" aria-hidden="true">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="orb orb-three"></div>
+    </div>
+
+    <!-- Splash screen -->
+
+    <div id="splash">
+        <div class="splash-content">
+            <img src="icon.svg" class="splash-logo" alt="">
+
+            <h1>UniMate <span>AI</span></h1>
+
+            <div class="edition">PRO • PAKISTAN EDITION</div>
+
+            <p>Your Personal University AI Assistant</p>
+
+            <div class="loader-line">
+                <div></div>
+            </div>
+
+            <small>Loading workspace...</small>
+
+            <div class="signature">
+                INNVOVATE BY <strong>ARHAM</strong>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Sidebar overlay -->
+
+    <button id="overlay"
+            aria-label="Close navigation"
+            hidden></button>
+
+    <!-- Sidebar -->
+
+    <aside id="sidebar">
+        <div class="brand">
+            <img src="icon.svg" alt="UniMate AI">
+
+            <div>
+                <div class="brand-title">
+                    UniMate <span>AI</span>
+                </div>
+
+                <small>PRO • PAKISTAN</small>
+            </div>
+        </div>
+
+        <nav id="navigation" aria-label="Main navigation"></nav>
+
+        <div class="sidebar-bottom">
+            <div class="engine-box">
+                <span class="online-dot"></span>
+
+                <div>
+                    <strong id="engineName">
+                        Offline Engine
+                    </strong>
+
+                    <small id="networkStatus">
+                        Checking connectivity
+                    </small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main application -->
+
+    <div class="application">
+
+        <header class="topbar">
+
+            <div class="row">
+                <button class="icon-btn"
+                        id="menuButton"
+                        aria-label="Toggle navigation">
+                    ☰
+                </button>
+
+                <div>
+                    <h2 id="pageTitle">Dashboard</h2>
+                    <small id="currentDate"></small>
+                </div>
+            </div>
+
+            <div class="row header-actions">
+                <button class="search-button"
+                        id="searchButton">
+                    ⌕ Search
+                    <kbd>Ctrl K</kbd>
+                </button>
+
+                <button class="icon-btn"
+                        id="themeButton"
+                        aria-label="Change theme">
+                    ☾
+                </button>
+
+                <button class="icon-btn"
+                        data-route="planner"
+                        aria-label="Deadlines">
+                    ◷
+                </button>
+
+                <button class="avatar"
+                        data-route="profile"
+                        id="profileAvatar"
+                        aria-label="Student profile">
+                    S
+                </button>
+            </div>
+
+        </header>
+
+        <main id="workspace" tabindex="-1"></main>
+
+        <!-- Permanent creator signature -->
+
+        <footer id="ArhamSignatureFooter" class="signature">
+            <div class="signature-heart" aria-hidden="true">♡</div>
+
+            <div>
+                INNVOVATE BY <strong>ARHAM</strong>
+                FOR OUR SISTER AND BROTHER
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Mobile bottom navigation -->
+
+    <nav class="bottom-nav" aria-label="Mobile navigation">
+
+        <button data-route="home">
+            <span>⌂</span>
+            Home
+        </button>
+
+        <button data-route="study">
+            <span>▤</span>
+            Study
+        </button>
+
+        <button data-route="tutor" class="central-ai">
+            <span>✦</span>
+            AI
+        </button>
+
+        <button data-route="library">
+            <span>▱</span>
+            Library
+        </button>
+
+        <button data-route="profile">
+            <span>◎</span>
+            Profile
+        </button>
+
+    </nav>
+
+    <!-- Global search -->
+
+    <dialog id="searchDialog">
+        <div class="dialog-title">
+            <h2>Search UniMate</h2>
+
+            <button class="icon-btn"
+                    id="closeSearch"
+                    aria-label="Close search">
+                ×
+            </button>
+        </div>
+
+        <input id="globalSearch"
+               placeholder="Search tools, universities and documents...">
+
+        <div id="searchResults"></div>
+
+        <div class="signature">
+            INNVOVATE BY <strong>ARHAM</strong>
+            FOR OUR SISTER AND BROTHER
+        </div>
+    </dialog>
+
+    <!-- Notifications -->
+
+    <div id="toastContainer"
+         role="status"
+         aria-live="polite"></div>
+
+    <!-- Document print area -->
+
+    <div id="printArea"></div>
+
+    <script src="universities.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
